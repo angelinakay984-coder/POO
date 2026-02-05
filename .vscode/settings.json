@@ -1,0 +1,26 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "TP",
+            "group": "GENUIS",
+            "database": "C:\\Users\\DELL\\Desktop\\TEST"
+        }
+    ],
+    "sqltools.useNodeRuntime": true,
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\JAVAC\\javafx-sdk-25.0.2\\lib\\javafx.base.jar",
+        "c:\\JAVAC\\javafx-sdk-25.0.2\\lib\\javafx.controls.jar",
+        "c:\\JAVAC\\javafx-sdk-25.0.2\\lib\\javafx.fxml.jar",
+        "c:\\JAVAC\\javafx-sdk-25.0.2\\lib\\javafx.graphics.jar",
+        "c:\\JAVAC\\javafx-sdk-25.0.2\\lib\\javafx.media.jar",
+        "c:\\JAVAC\\javafx-sdk-25.0.2\\lib\\javafx.swing.jar",
+        "c:\\JAVAC\\javafx-sdk-25.0.2\\lib\\javafx.web.jar",
+        "c:\\JAVAC\\javafx-sdk-25.0.2\\lib\\javafx-swt.jar",
+        "c:\\JAVAC\\javafx-sdk-25.0.2\\lib\\jdk.jsobject.jar",
+        "c:\\JAVAC\\javafx-sdk-25.0.2\\lib\\jfx.incubator.input.jar",
+        "c:\\JAVAC\\javafx-sdk-25.0.2\\lib\\jfx.incubator.richtext.jar"
+    ]
+}
